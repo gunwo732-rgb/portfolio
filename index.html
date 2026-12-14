@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내 포트폴리오</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#080d16">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="포트폴리오">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAUSUlEQVR4nO2deZBcR3nAv6+735v7WO1Ku9a9a1vWhW0sfGAcX4QyARwgMeADpVIuUilwFWeBY2yQEojlBCgSDAFCErBlbOOYw8QcMRSOuSUbJEtrWZLL2pV2de4x98yb9173lz/erjw6nryaY+fY/tVqqqTSzPab+U3393X3+xrjC1aARnM6WLMboGldtBwaX7QcGl+0HBpftBwaX7QcGl+0HBpftBwaX7QcGl+0HBpftBwaX7QcGl+0HBpftBwaX7QcGl+0HBpftBwaX0TdXokhIAAAUN1esmkgAAGoV78SxOmrbhmIvD91oB5yIAAilSTYCpj39zaHCBhimANDX0UQAUBarpIKsVUumYiYYDwoiKj2b2nNcjAER5EtjTVx85Ik7wt2wEilMo7zQtZ+Lk1FF8PiVD+QoXIkSYqtmBdb1W12hbAFrpoUlcdK2V1j+X1pZnLkrMYupDY5GFJZsoQRu2MgcHUPC/I69WfNBgEUOXvy+S+/7GzPYPQEP5ChLEuzK7jsltWJi3q56V11a1w5orLOn9hyaOSxXbLkMoNTDR8JVr/7HAFcwphI/tNaY3VMZdyZDNJtBEYEOSpzzy57yyRGpv1AIEcZXaELPnpZeHHMydnNbubJIKKIm9ld4y996VlZlsixam9rkIMhFdz4p1eG3tynJspgtEDHWl8kYYjLCTv1ge2UcUAgEACCstWKD17adUmvkymjaMWrJlcZXcGjPx8a+uYOETao2i9ttdfGkErSWBMPXt2jMnYHmgEAHKko+cJg6C19VJLAEBnKkptY3ZO4cL6Ts1vTDABAwdyc3X35ovDShCxLqDZervbyEMBW5rokBDmoKl+jDWAADpnrkhBgU8OKoviaHuQtqsVxSBEPG/GV3cqRVedSNVwkA94bbJE4rFEggqtYt8kiAiQBAHJmdofqNZHQaAI9oVqS7GrlIADADshaXxXvQivnbhCrD/Fmm9omYObAx6upFi2Hxhcth8YXLYfGFy2Hxhcth8YXLYfGFy2Hxpe5KwcCcmQIwJGxDtig1ADmqBwIKEml3bxDMuMWLOVoP06lfntI2wcElKAEY/f2335p7IIh68jn9j+23zoW4qZqk0WT2WEuysGQZZzC/RfccXPvtQBwUWxgINT39uc3ajNOYs4NKxxZxs3f0L3u5t5rHZKSlCR1YXRgZWSJpWw9uFQyt3oOBHBJRXloQ/96AODAvGXLCSd7xJ40UOiuo5K51XNw5Bm38IHFN54fXiRJMURFhID/eeinI9aYyUQd9vN3EHNIDoaYl9ZF0f47Fv+5AmLIFCmObE9x5GsHn4yLsKIO3tNWDXNIDgCUJDcMrA8yk4iO3563Yd+DRVkWyHWncRJzRQ6BPOXkbum97prkhZIURyZJMWSPH/vlzye3JURY6m7jFOaEHAhYVs6iQPedy99DQAzRexx3svcOPxLhQamT2NMxJ+TgyHKy9PFl7+4zu7wI1Hv83P7/HrHGgszUcehp6Xw5OLKsW7w6ufbW3uvU9IDCkW3N7nnoyM+7RNQl2ew2tiidL4ciMpBvHPgrhgzAu2kNHHI37HuQiGrcn93ZdLgcAnnKzb9v0Z9dFB3wIlBFiiH7j4M/2ZrdHdPp6xnpZDkYYFGWV4QXfXjJXygghqiAOLLh0tF/Hfl+XER0hnJmOlkORLTJuaf/trgIExECevUI/mH4oUknZyDXceiZ6Vg5OLK0U7ix54q3dl8mK+LQH09sfXJ8S9KI6m7jVelMORDAIZk0ovf030ZACOg9Zt3iZ4a+HWSG7jNmQmfK4S2wfWzpXy4P9ioib4GNIX5p9Ad7i6MhFtBbN2ZCB8rBkOVk8fL4ytvPuUFNZygc2c780DcO/jipJzZmTAfKAUAIuHFgvcEETd8fL0ltHNpcVg5vhdJubUKnvVMCecrJ39Z3/eXxlZULbI8cffqZ1I6ETl/Pho6SAwEtZS8JzL9z2dQCmze9ccRO/fP+x6I8pM04KzpKDoasIK27lt/cbcTV9MQGAm4afuRweTKgk5SzpHPk8HYOv2neJe/qvdqLQL3HZ9I7Hjv2y6Sh49CzpkPkOL5z+NP97/WqkRMQAJZUeeO+zVzvKa+KDpGDI8+4+fcvvnFVZOn0AhsxxK+OPrkjvy/CQ3qBrQo6QQ4GWJDW2sjyDyy6cXrKS3Fke4ujXxl9IimiUg8oVdEJciCiQ+6GgfVhHpieLAcA+OzQw3lpcWQ6Cq2OtpeDI0s5+ZsWXH1918WVC2xPjP32JxPP6omNWmhFOWYePSKgrdwFZvLu5bcQwNQCG2LKyX926GF9Y3SNtJYcDBEBJRCbWc0MjiwvSx9betPCQLeavoONAX7hwOND1pEQCzRgYqOt5kpqa2oLycGRFWW5rOwgM3Nu0VK2QH7m/591i1cmV//1OW+qnNh4NrvnW4efasjEBgJJstMWsPbIje1UqZant4ocAnnaLVwYHXh07d3/e/G9X135wSXBBRNO9gxldxSRYHxj/9TOYQ+H3A1DmxWohpy9RgAMc7vHW/9kGURUZTe3dxIFq3pobQk5BPJJJ3dFYtWjaz/5huSapcEF75z/hh9d/Jn39r0x5eRtcvkpXYhAnnJzt59zwyWx87yJDe/xW4ef2pLZHeMN2TlMRDwo0jvHcnsnRcQg2aKhLrlKRI3UtqOFfWkeEFWX8W++HJ4ZVyZWb179iYSIuCQJSJLqErF/WfH+f1/54W4jnnJyAvnxzgABS6p8XnjRR5a+snOYIY5YY1/Y/904b+S9jYgk1fBDg066LCImKWrBHyMRKI7mRr6zCwXWEiI1uT6HgXzCyb0+sXrzmju9+9wFcgLiyAiIiN654A1XJlff8/K3vj/2mygPmUx4pRMs1/7U8tuSIlp5w8E/Dj884WTnGbEGLqMQ8YAojWT3fGHLsvVrYyvmAWALnbDBkKRKbz86tHnQTpeZyWtpWzPlEFNmrHpo2gyG7PiWTwDwBotes+sbqz5ydddrNg0/OuHkuo3YhJN9S89lb+u5vHJi46nJP3xv7DddjV9gI0U8JIoHs7s///uui3rjq3vMriBAUw+YJQAEUmSPFzODY5nBMQDgAV71AV4eTZNDIJ90c69PrNpcYYYCYoAuSS9P8bIPAiKg9X1/elVi7V0v/9dPJ57rNmIb+tcTACIQEAIUpPXZoW+bKGo5DHHmkCJmCiCa2HJo4vcHW+c8L3IVMOQhAYA1mgHNkmN6NFm1ec2dCRFR0xElRzbuZG8bvG9d/LxP9b83xEzvH73KkP2hvkfXfvK+/d+J83B/qK/yWfePPvFCYX+PkZi9dXkiABARY/qvs/Rrz8R010WK6tKgJsgxNZokpyLQys94zE7f+sJ9z+f3bcu/tDW7Z9O5t18avwAAFBGf7lf+btl7AIC80jxAHNmLhQNfG32yCTuHEQBg6uznFpEDoY7HY8+2HFO5SXL15tUVo8m0GbcMbtpZGOoSUQDYVThw087PfGjJOz+45B0CuZwaYsCbCZ3atEFECBuGHrSUHZ/lAiyIJJVyJHJkBm+BtA+IgBypJDGTA6tDmDyrclSOJnEeruwzjtnpWwbvHSwMH+8AojwoSf3j8MNPp57fdO7ta6PLCYgAjm8f95748JFf/GJye7cRc2fXDFWWImbE13WHlsR5WLTCcfZE5Obt4nA29+KELEtm1JSqwGzKYVTmJieaMWanbx3cVGkGAEhSCNBjJJ7L7n37jo2fWPauv130VgR4pQog4jE7fd/+70RnuTQPoiq7kYHk/DcuM5MBkqr20K9OYKAnFD03mbhw/tGnhq3DhfZIZUVlnzEdZ0yNJk7m1hc27SwMnRo0EIBLMiZCLsm7X/6m14X0h/oAgCMCwKbhRw+VJ7qN+OxFG4jKluFl8XNuPBcQ3KKDCGezkNxQiICIwJwXXPiO8w4+vtceL6HBqo6HZmOo9OKMU3MT5pkxuGlH/jRmHEeSYsC6jfjTqe1ve/5T3z7yi4xbSDm5Lx743qNH/2+2S/Mo4gE+/9qlwJAchQzBi39a5QeRoSxLHjJ6rllSY2mahvccx+dAK2e6KnKTVzHDg4BckgkRycvSx176+hdHvqdIHSpPRHhQzWKegIjScWPnd5vzQ7LkYquuzSJDVZahxbHQomhxJFf14NLYnsMbTa480Qz1SgQ6IzOOI0kZKGIiPGanJ5xsTIQb2vjTQxBaFG3C7z1LiAg5BhdGQVHV3UcDe47K0eSkPsMzY/B0ccaZ8RZcDBQAMPsbyr0pfR4yoE1qifFwTZ9vo+TgyNJu/rRmjNmZW6sy4zhttRmrjWnIsMIQi7K8NrL81NnxM+QmmlajUTGHJHnX8pu9/RknZK2Dm3bk92kz2oKGyEFEJhMLA92SJBE5JNn0HKg2o41o0LDCSsr57rFfc+QGEwbyw+XJW1/YtPNschNN02lIQCpJxXjoG4d+LEldP+/ig+XxL438YLh0RJvRXjQwlTVQ/NvBH3794I8kyCAzYyKszWgvGjtDmhRRryqXItK3JbYdjZVDC9HWtMAeFU2rouXQ+KLl0Pii5dD4ouXQ+FKtHAhApDJOq2yQaxSEDCkvyVLAcK4tBlcrBwEwdHZmQXb0G6YATObszlHBBd7h34NTqVYORRjm9h/Szos5jIrOVIQAOFJJWj85AlPbdDvxMv2pIeZgSGWV//LLZEkMcXAJ1PS9X+3+owgkAQJLGMUHDjgv5DDEW79gS92pYYZUEYa5M5jN3L0r9vHzxeIQOdQhXQgDNJgqydxX9hUfHsHoXDQDap0+V4QRYT+XSt2xPfTmXmNdF+s222Jz5ZmhgnR256yfHnV25TDK59hg8go1r60owoigrFt44AA8Mophju0f1VNZUdEFg2FMnNhnIBBR+/SONTa1HgtvikAgJgxQBA4REWCbh24MMGFMBR8VIAIQOGnLK+bTyn2k1zQnZUENH0WdVmUJmCIEoI6YVEMAUKRO2eTu3QxSGMp0va6vFe6cPhMcZcEpHsiiYFUHTHWQgwEQQM4lCdQSd5vXjEsAQBHGDHZihE2ABrcO57O7JpKvXeDmHWzByQ8CUiRixvizo06qzILVVxOsVQ6GYCkCwOuTgavigYUmZ82tjlU7BGmp/pi3f5a2JlwV53iiH8QEm/jVqBE3I+cmpeWCmp1SUzMCEZAzHhbZneOpZ4+wQE132WN8wYqqn8wQipKWBPjfL01cFQ8IRNnescYUDBAB9lnuvaPZn6WsmMCTo1JJyLDrsnPia3tExGihL4MiJ2dnto+ltx1FxKlevVqql4MBlIn6DP7Aiu6BoEi5U5u+cKq2XRvjzYSFGQqED+1L/89kKSFO7D8QQIGypZEMBPoiRsxsfgyOQIrcrG0dLrg5mwXOVBl8pi9ZixxFRV87b94NyeC4q4y21uF0SIIAw7xUN+0eP2xLE/HkTx+RpCJ3Nm/0fzUQmMGAVx+EVlJlzMEQCpIui5rXJAKpTjQDADiCpajX4O/uCd83mg2e1HkAABFyZIZooaRWERHVaz63SjkQwCG6Im4GEIst9MWpMwyhTHRZzAwzPPUN96b7pOWSS61wbzciomDc5N4QU/sLVp+tIECfwZv/ljQSBJAE8wSPcFZSxCviCmTo5G3kLLI4HuwOt0IKr6SyxgqFQ1kAMKJm7TO5taSy3vvR2XoATBdUOiHMRnDy9sJr+8+/7eLEyvkibLSAG0AETr48ufPo3gf+eGzrqBkLtGt56/YFEd2S85oPX7nqby4lIllyyW2VRVsjYi66buCcP1n+/Od//dKD24yYWYsfWo6zAznamfIFt69bc8cV1kQRCJC10KQfSbKzFnL22k9eU54o7P/RHjMeqHp86Yi1kFkDUVpubHly1fteV85YgFBxCExrgICckSJpuWvuuCLYFVKOqrqFWo6zABnKkrvwuoFgT5hs2QpB6GlBhtJyosu7FlyxxC06VbdTyzFjvKCUYXLlfFKtvWAPAADIMLFyPtTQVC3H2UCADEXIaJcUTYRrWvfRcnQ0tUms5dD4ouXQ+KLl0Pii5dD4ouXQ+KLl0Pii5dD4ouXQ+KLl0Pii5dD4ouXQ+KLl0Pii5dD4ouXQ+KLl0Pii5dD4ouXQ+KLl0Pii5dD4ouXQ+KLl0Pii5dD4ouXQ+KLl0Pii5dD4ouXQ+KLl0Pii5dD4UoscJAHavBztjFAAlaeuk2ybM9hJ1dTU6uUggJGy7Gw1CEAgHHNkXioOQIjkqsLBLPCmFyyeEYXRbC1Pr1IOIjARf5stF5RinSuIIjAZ/ipTthQxBCBCgx357QFly5Yu3kKAnNkZa2zLKA+IqmvWVimHAghzfL7oPDlpzRPMboNv0VnjEkQ5vmy5j48XI5wpAlJkhM2xraOHnt4X6AopRza7jaeDQLky0BXa/8MX03vHeUhUfapD9dUEiSCIeN9otj8gXh83U65qn+OtXh0ESAjMSbprOD3uqiifqmBMACjYtnufiSxOzHtNr52yahzX6w5yFloQPfzM0OD9vxNho5ZSk7UdqQFQJoow9vHFsRvnheK8c3Ifm+gPeXvTaHZH3omdWPUcGUrLNbuCF370qsVvOk9EzOY18zTYWWv/Ey8O3v87VZbM5E2TAwAYgEtQVLQmLC6PBRabvK1DEK9KccpV2wrO1lzZJYjwU+rhAyBD5UhZlvPWLOi5dHG4L9r0EAQBlKTCwczY1tH0nnERNhhnNR4TVKscXrMQoSSpTATQ/INHagSnkhQMM2QnJrEn/j9EBLfkqLJsqXSeBwQPidOcUHf21KGCMQEQQYhhuNnfnjrinQx5pmiCiAhEyICwOf2M5l7+dANU3Q43rVt5awVt3mNUBSmquOymX3+dG9A5IaSm7mg5NL5oOTS+aDk0vmg5NL5oOTS+aDk0vmg5NL5oOTS+aDk0vmg5NL5oOTS+aDk0vmg5NL5oOTS+aDk0vmg5NL78P5EDxt8WSvAwAAAAAElFTkSuQmCC">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root{color-scheme:dark;--bg:#080d16;--panel:#101827;--panel2:#141f30;--line:#26354a;--muted:#91a0b5;--text:#edf3fb;--accent:#54a8ff;--up:#ff647c;--down:#58a6ff;--gold:#e6bd68}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#17263d 0%,var(--bg) 55%);color:var(--text);font-family:Inter,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}.app{max-width:1120px;margin:auto;padding:20px 16px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:11px}.logo{width:38px;height:38px;border:1px solid #355174;background:linear-gradient(145deg,#1c3858,#101827);border-radius:11px;display:grid;place-items:center;color:#8bc6ff;font-weight:900}.brand strong{display:block;letter-spacing:.12em;font-size:13px}.brand small{color:var(--muted);font-size:11px}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#172338;padding:9px 12px;border-radius:9px;font-size:12px}.btn.primary{background:#2367a7;border-color:#347fbd}.btn:hover{filter:brightness(1.15)}.eyebrow{color:#8da3bd;font-size:12px}.hero{border:1px solid #263b55;background:linear-gradient(120deg,rgba(23,42,66,.96),rgba(13,22,36,.96));border-radius:17px;padding:22px;margin-bottom:14px;box-shadow:0 18px 50px #0004}.herohead{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.total{font-size:clamp(30px,6vw,48px);font-weight:750;letter-spacing:-.045em;margin:7px 0}.gain{font-size:14px;font-weight:650}.muted{color:var(--muted)}.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:22px}.metric label{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}.metric b{font-size:14px}.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin-bottom:14px}.panel{background:linear-gradient(180deg,#111b2a,#0e1724);border:1px solid var(--line);border-radius:14px;padding:17px;min-width:0}.panelhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.panelhead h2{font-size:13px;margin:0;letter-spacing:.04em}.panelhead small{color:var(--muted);font-size:10px}.chart{height:180px;width:100%;display:block}.alloc{display:flex;align-items:center;gap:18px;min-height:180px}.donut{width:140px;height:140px;flex:none}.legend{display:grid;gap:9px;min-width:0;width:100%}.legendrow{display:flex;justify-content:space-between;gap:8px;font-size:11px}.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:7px}.tablewrap{overflow:auto}.holdings{width:100%;border-collapse:collapse;min-width:600px}.holdings th{text-align:right;color:var(--muted);font-size:10px;font-weight:550;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}.holdings th:first-child,.holdings td:first-child{text-align:left}.holdings td{text-align:right;padding:13px 8px;border-bottom:1px solid #1d2a3b;font-size:12px;white-space:nowrap}.holdings tbody tr{cursor:pointer}.holdings tbody tr:hover{background:#172338}.ticker{font-weight:700}.ticker small{display:block;color:var(--muted);font-size:10px;font-weight:400;margin-top:3px}.pill{font-size:10px;border:1px solid #30435c;color:#9fb5ce;border-radius:20px;padding:3px 7px}.positive{color:var(--up)}.negative{color:var(--down)}.empty{color:var(--muted);text-align:center;padding:32px 10px;font-size:12px}.lower{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.txlist{display:grid;gap:0}.tx{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #1d2a3b;font-size:11px}.tx:last-child{border:0}.tx small{display:block;color:var(--muted);margin-top:3px}.status{font-size:10px;color:var(--muted);margin-top:12px;line-height:1.6}.modalback{position:fixed;inset:0;background:#000a;z-index:10;display:none}.modal{position:fixed;z-index:11;left:50%;top:50%;transform:translate(-50%,-50%);width:min(540px,calc(100% - 24px));max-height:88vh;overflow:auto;background:#111c2c;border:1px solid #34465f;border-radius:16px;padding:20px;display:none;box-shadow:0 30px 100px #000b}.modal h3{margin:0 0 16px;font-size:16px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.field{display:grid;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:10px;color:var(--muted)}.field input,.field select{width:100%;background:#0a1220;border:1px solid #2b3b52;border-radius:8px;padding:10px;outline:none}.field input:focus,.field select:focus{border-color:var(--accent)}.modalfoot{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.modalfoot button{flex:1 1 88px}.tabs{display:flex;gap:6px}.tab{border:1px solid var(--line);background:#0c1523;border-radius:7px;padding:6px 10px;font-size:10px}.tab.active{background:#20456c;border-color:#3b78b2}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#203b58;border:1px solid #4675a1;padding:10px 15px;border-radius:10px;font-size:12px;display:none;z-index:30}.smallnote{font-size:10px;color:var(--muted);line-height:1.6;margin-top:12px}
+
+.heatmap-panel{margin-bottom:14px;padding:17px;overflow:hidden}.heatmap-panel .panelhead h2{font-size:15px}
+
+.heatmap-content{padding:0}
+.heatmap-legend{display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-size:10px;color:#c2cede;margin:0 2px 10px}
+.legend-swatch{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px}
+.up-swatch{background:#b94c62}.down-swatch{background:#3977b6}
+.heatmap-wrap{position:relative;width:100%;height:clamp(300px,56vw,480px);background:#0a1320;border:1px solid #1f3045;border-radius:10px;overflow:hidden}
+.hm-cell{position:absolute;container-type:size;padding:3px;cursor:pointer;color:#f2f6fc}
+.hm-cell>div{height:100%;border-radius:8px;padding:10px 12px;overflow:hidden;display:flex;flex-direction:column;gap:2px;transition:filter .15s}
+.hm-cell:hover>div,.hm-cell:focus-visible>div{filter:brightness(1.2)}
+.hm-name{font-weight:700;font-size:clamp(13px,7cqmin,26px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hm-value,.hm-rate{display:none;font-size:clamp(12px,5.5cqmin,20px)}.hm-rate{font-weight:700}
+@container (min-height:56px){.hm-rate{display:block}}
+@container (min-height:80px) and (min-width:110px){.hm-value{display:block}}
+@media(max-width:760px){.heatmap-legend{gap:10px}.heatmap-legend .muted{width:100%}}
+@media(max-width:760px){.grid,.lower{grid-template-columns:1fr}.hero{padding:18px}.hero-meta{gap:16px}.alloc{justify-content:center}.top{align-items:flex-start}.actions .btn{padding:8px}.app{padding:14px 11px 38px}}
+@media(max-width:420px){.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.herohead{display:block}.herohead .pill{display:inline-block;margin-top:8px}.total{font-size:34px}}
+
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.holdings tbody tr:focus-visible{outline-offset:-2px}
+@media(max-width:760px){
+.top{flex-direction:column;align-items:stretch}.actions{display:grid;grid-template-columns:1fr 1fr}.actions #addBtn{grid-column:1/-1;order:-1;padding:11px}
+.holdings{min-width:0}.holdings th:nth-child(n+2):nth-child(-n+4),.holdings td:nth-child(n+2):nth-child(-n+4){display:none}.holdings td,.holdings th{padding-left:5px;padding-right:5px}
+}
+.hm-cell>div{position:relative}.hm-cell>div>span{position:relative;z-index:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{border:1px solid #30435c;background:#0c1523;border-radius:8px;padding:6px 9px;font-size:11px;text-align:left}.chip:hover{border-color:var(--accent)}.chip.on{background:#20456c;border-color:#3b78b2}.chip small{color:var(--muted);margin-left:6px}
+.app{padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:calc(38px + env(safe-area-inset-bottom,0px))}
+body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+#splash{position:fixed;inset:0;z-index:9999;background:#0e1626;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;animation:splashOut .45s 1.35s ease forwards}
+#splash svg{width:min(34vw,150px);height:auto;overflow:visible}
+#splash rect{transform-box:fill-box;transform-origin:center;opacity:0;animation:splashPop .45s cubic-bezier(.2,.9,.3,1.25) forwards}
+#splash polyline{stroke-dasharray:1;stroke-dashoffset:1;animation:splashDraw .5s .55s ease-out forwards}
+#splash .t{color:#c9d6e8;font-size:15px;letter-spacing:.02em;opacity:0;animation:splashFade .4s .75s ease forwards}
+@keyframes splashPop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes splashDraw{to{stroke-dashoffset:0}}
+@keyframes splashFade{to{opacity:1}}
+@keyframes splashOut{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){#splash{display:none}}
+</style>
+</head>
+<body>
+<div id="splash"><svg viewBox="128 128 768 768" aria-hidden="true"><rect x="128" y="128" width="428" height="472" rx="36" fill="#22c55e" style="animation-delay:0.05s"/><rect x="580" y="128" width="316" height="300" rx="36" fill="#3fa76b" style="animation-delay:0.12s"/><rect x="580" y="452" width="316" height="184" rx="36" fill="#2f7d57" style="animation-delay:0.19s"/><rect x="128" y="624" width="428" height="272" rx="36" fill="#d4463f" style="animation-delay:0.26s"/><rect x="580" y="660" width="316" height="236" rx="36" fill="#5bd68b" style="animation-delay:0.33s"/><polyline pathLength="1" points="196,508 290,414 352,468 488,238" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="t">내 포트폴리오</div></div>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">P</div><div><strong>PORTFOLIO TERMINAL</strong><small>개인 자산 관리</small></div></div>
+ <div class="actions"><button class="btn" id="backupBtn">데이터 백업</button><button class="btn" id="restoreBtn">백업 불러오기</button><input id="restoreFile" type="file" accept="application/json" hidden><button class="btn" id="refreshBtn">↻ 시세 갱신</button><button class="btn primary" id="addBtn">+ 종목 추가</button></div>
+</header>
+<section class="hero">
+ <div class="herohead"><div><div class="eyebrow">총 평가금액 (원화 환산)</div><div class="total" id="total">₩0</div><div class="gain" id="totalGain">—</div></div><span class="pill" id="marketStatus">시세 확인 전</span></div>
+ <div class="hero-meta">
+  <div class="metric"><label>총 매입원금</label><b id="cost">₩0</b></div>
+  <div class="metric"><label>평가손익</label><b id="profit">₩0</b></div>
+  <div class="metric"><label>보유 종목</label><b id="count">0</b></div>
+  <div class="metric"><label>USD/KRW 환율 (눌러서 직접 입력)</label><b id="fx">—</b></div>
+ </div>
+</section>
+<section class="panel heatmap-panel" id="heatmapPanel">
+ <div class="panelhead"><span><h2>한눈에 보기</h2><small>블록 크기는 평가금액, 색은 수익률이에요</small></span></div>
+ <div class="heatmap-content">
+  <div class="heatmap-legend"><span><i class="legend-swatch up-swatch"></i>수익</span><span><i class="legend-swatch down-swatch"></i>손실</span><span class="muted">블록을 누르면 종목 상세 정보가 열립니다.</span></div>
+  <div class="heatmap-wrap"><div id="heatmap" role="group" aria-label="보유 종목별 평가금액과 수익률 히트맵"></div></div>
+  <div id="heatmapEmpty" class="empty" hidden>아직 보유 종목이 없어요. 위의 “+ 종목 추가”로 시작해 보세요.</div>
+ </div>
+</section>
+<section class="panel">
+ <div class="panelhead"><h2>보유 종목</h2><small>종목을 선택하면 거래 내역과 매수 단가를 관리할 수 있어요</small></div>
+ <div class="tablewrap"><table class="holdings"><thead><tr><th>종목</th><th>보유수량</th><th>평균매입가</th><th>현재가</th><th>평가금액</th><th>손익률</th><th>손익</th></tr></thead><tbody id="holdings"></tbody></table></div>
+ <div class="smallnote">수익률은 원화 기준이며 매수 당시 환율을 반영합니다. 시세 자동 조회는 네트워크·제공처 제한으로 실패할 수 있어요.</div>
+</section>
+<div class="grid">
+ <section class="panel"><div class="panelhead"><h2>자산 추이</h2><div class="tabs"><button class="tab active" data-range="30">30일</button><button class="tab" data-range="90">90일</button><button class="tab" data-range="all">전체</button></div></div><svg class="chart" id="historyChart" viewBox="0 0 600 180" preserveAspectRatio="none"></svg><div class="status" id="historyHint">앱을 사용한 날부터 자산 기록이 쌓여요.</div></section>
+ <section class="panel"><div class="panelhead"><h2>자산 배분</h2><small>평가금액 기준</small></div><div class="alloc"><svg class="donut" id="donut" viewBox="0 0 160 160"></svg><div class="legend" id="legend"></div></div></section>
+</div>
+<div class="lower">
+ <section class="panel"><div class="panelhead"><h2>최근 거래 내역</h2><button class="btn" id="allTxBtn">전체 보기</button></div><div class="txlist" id="transactions"></div></section>
+ <section class="panel"><div class="panelhead"><h2>시장 데이터</h2><small>마지막 업데이트</small></div><div id="quoteInfo" class="status">아직 시세를 조회하지 않았어요.</div><div class="status">※ 자동 시세는 참고용입니다. 실제 체결가·환전환율·수수료와 차이가 날 수 있습니다.</div></section>
+</div>
+</div>
+<div class="modalback" id="back"></div>
+<div class="modal" id="modal"><h3 id="modalTitle">종목 추가</h3><form id="assetForm"><div class="formgrid">
+ <div class="field"><label>종목명</label><input id="name" required placeholder="예: NVIDIA"></div>
+ <div class="field"><label>티커 / 조회 코드</label><input id="symbol" placeholder="비워두면 자동으로 찾아요"></div>
+ <div class="field full" id="symHints" style="display:none"><label>추천 티커 · 눌러서 바꿀 수 있어요</label><div class="chips" id="symChips"></div></div>
+ <div class="field"><label>거래 통화</label><select id="currency"><option value="USD">USD · 미국 주식</option><option value="KRW">KRW · 국내 주식</option></select></div>
+ <div class="field"><label>현재가 (해당 통화)</label><input id="price" type="number" min="0" step="any" required></div>
+ <div class="field"><label>매수 수량</label><input id="shares" type="number" min="0.000001" step="any" required></div>
+ <div class="field"><label>1주당 매입가</label><input id="buyPrice" type="number" min="0" step="any" required></div>
+ <div class="field"><label>매수 당시 환율 (USD만, 선택)</label><input id="buyFx" type="number" min="0" step="any" placeholder="비우면 현재 환율"></div>
+ <div class="field"><label>매수 날짜</label><input id="buyDate" type="date"></div>
+ </div><div class="modalfoot"><button class="btn primary" type="submit">저장</button><button class="btn" type="button" id="closeModal">취소</button></div></form></div>
+<div class="modal" id="detail"><h3 id="detailTitle">종목 관리</h3><div id="detailBody"></div><div class="modalfoot"><button class="btn primary" id="buyMore">추가 매수</button><button class="btn" id="sellSome">매도 기록</button><button class="btn" id="editAsset">종목 수정</button><button class="btn" id="deleteAsset">종목 삭제</button><button class="btn" id="closeDetail">닫기</button></div></div>
+<div class="modal" id="tradeModal"><h3 id="tradeTitle">추가 매수</h3><form id="tradeForm"><div class="formgrid">
+ <div class="field"><label id="tradeQtyLabel">수량</label><input id="tQty" type="number" min="0" step="any" required></div>
+ <div class="field"><label id="tradePriceLabel">1주당 가격</label><input id="tPrice" type="number" min="0" step="any" required></div>
+ <div class="field" id="tFxField"><label>USD/KRW 환율</label><input id="tFx" type="number" min="0" step="any"></div>
+ <div class="field"><label>거래 날짜</label><input id="tDate" type="date"></div>
+ </div><div class="smallnote" id="tradeNote"></div><div class="modalfoot"><button class="btn primary" type="submit">기록하기</button><button class="btn" type="button" id="closeTrade">취소</button></div></form></div>
+<div class="modal" id="txModal"><h3>거래 내역</h3><div id="allTransactions" class="txlist"></div><div class="modalfoot"><button class="btn" id="closeTx">닫기</button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+(()=> {
+'use strict';
+const KEY='app-portfolio-v1', HISTORY='portfolio-history-v1', TXKEY='portfolio-transactions-v1';
+const $=id=>document.getElementById(id), today=()=>new Date().toISOString().slice(0,10);
+let state={kr:false,items:[],usdKrw:0,fxDate:''},transactions=[],history=[],selected=null,editing=null,chartRange='30',busy=false;
+const colors=['#4da3ff','#e6bd68','#a78bfa','#41c7a6','#ff8b70','#79a9d5','#d58acb','#9cbb70'];
+const num=v=>Number.isFinite(Number(v))?Number(v):0, fmt=(v,cur='KRW',digits=0)=>cur==='USD'?'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}):'₩'+Math.round(Math.abs(v)).toLocaleString('ko-KR');
+const signed=v=>(v>0?'+':v<0?'−':'')+fmt(v), pct=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(2)+'%';
+const cls=v=>v>0?'positive':v<0?'negative':'';
+const fxNow=()=>state.usdKrw>0?state.usdKrw:1350;
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));localStorage.setItem(TXKEY,JSON.stringify(transactions));localStorage.setItem(HISTORY,JSON.stringify(history))}catch(e){toast('이 브라우저에는 저장할 수 없어요. 데이터 백업을 꼭 받아 두세요.')}}
+function normalize(it){
+ if(!Array.isArray(it.lots)||!it.lots.length){it.lots=[{id:'legacy-'+it.id,shares:num(it.shares),price:num(it.cost),fx:num(it.buyFx)||(it.currency==='USD'?fxNow():1),date:today()}];}
+ it.lots=it.lots.filter(l=>num(l.shares)>0);
+ it.currency=it.currency==='USD'?'USD':'KRW';it.symbol=it.symbol||'';
+ recalc(it);return it;
+}
+function recalc(it){
+ const q=it.lots.reduce((s,l)=>s+num(l.shares),0),basis=it.lots.reduce((s,l)=>s+num(l.shares)*num(l.price),0);
+ it.shares=q;it.cost=q?basis/q:0;
+ const fxCost=it.currency==='USD'?(it.lots.reduce((s,l)=>s+num(l.shares)*num(l.price)*num(l.fx||fxNow()),0)/(basis||1)):1;
+ it.buyFx=fxCost;
+ return it;
+}
+function buyFxAvg(it){return it.currency==='USD'?(it.lots.reduce((s,l)=>s+num(l.shares)*num(l.price)*num(l.fx||fxNow()),0)/(it.lots.reduce((s,l)=>s+num(l.shares)*num(l.price),0)||1)):1;}
+function val(it){return it.shares*it.price*(it.currency==='USD'?fxNow():1)}
+function basis(it){return it.lots.reduce((s,l)=>s+num(l.shares)*num(l.price)*(it.currency==='USD'?num(l.fx||fxNow()):1),0)}
+function pl(it){return val(it)-basis(it)}
+function rate(it){const b=basis(it);return b?pl(it)/b*100:0}
+let toastT;function toast(s){const t=$('toast');t.textContent=s;t.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>t.style.display='none',2300)}
+function saveHistory(){
+ if(state.items.some(i=>i.currency==='USD')&&!(state.usdKrw>0))return;
+ const v=state.items.reduce((s,it)=>s+val(it),0),d=today(),last=history[history.length-1];
+ if(last&&last.date===d)last.value=v;else history.push({date:d,value:v});
+ if(history.length>400)history=history.slice(-400);
+}
+function load(){
+ try{const raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw&&Array.isArray(raw.items)){state={...state,...raw};state.items=state.items.map(normalize)} }catch(e){toast('기존 데이터를 읽지 못했어요. 백업 파일을 확인해 주세요.')}
+ try{transactions=JSON.parse(localStorage.getItem(TXKEY)||'[]');if(!Array.isArray(transactions))transactions=[]}catch(e){transactions=[]}
+ try{history=JSON.parse(localStorage.getItem(HISTORY)||'[]');if(!Array.isArray(history))history=[]}catch(e){history=[]}
+ // 이전 버전 데이터의 매수 내역을 최초 1회 기록
+ if(!transactions.length)state.items.forEach(it=>transactions.push({id:Date.now()+Math.random(),date:today(),type:'매수',name:it.name,shares:it.shares,price:it.cost,currency:it.currency,note:'기존 보유 내역 이관'}));
+ saveHistory();persist();
+}
+function render(){
+ const total=state.items.reduce((s,it)=>s+val(it),0),cost=state.items.reduce((s,it)=>s+basis(it),0),profit=total-cost,r=cost?profit/cost*100:0;
+ $('total').textContent=fmt(total);$('totalGain').textContent=state.items.length?`${signed(profit)}  (${pct(r)})`:'보유 종목을 추가해 주세요';$('totalGain').className='gain '+cls(profit);
+ $('cost').textContent=fmt(cost);$('profit').textContent=signed(profit);$('profit').className=cls(profit);$('count').textContent=state.items.length+'종목';$('fx').textContent=state.usdKrw?state.usdKrw.toLocaleString('ko-KR',{maximumFractionDigits:2})+'원':'조회 전 · 임시 1,350원 적용';
+ $('marketStatus').textContent=state.fxDate?'환율 기준 '+state.fxDate:'시세 확인 필요';
+ const body=$('holdings');body.innerHTML=state.items.length?state.items.map(it=>`<tr data-id="${it.id}" tabindex="0"><td><span class="ticker">${esc(it.name)}</span><small>${esc(it.symbol||'티커 미등록')} · ${it.currency}</small></td><td>${it.shares.toLocaleString('ko-KR',{maximumFractionDigits:5})}</td><td>${fmt(it.cost,it.currency,2)}</td><td>${fmt(it.price,it.currency,2)}</td><td>${fmt(val(it))}</td><td class="${cls(rate(it))}">${pct(rate(it))}</td><td class="${cls(pl(it))}">${signed(pl(it))}</td></tr>`).join(''):'<tr><td colspan="7" class="empty">아직 보유 종목이 없어요. 종목 추가를 눌러 시작하세요.</td></tr>';
+ renderAllocation();renderHeatmap();renderHistory();renderTransactions();
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+function renderHeatmap(){
+ const svg=$('heatmap'),empty=$('heatmapEmpty');
+ const items=state.items.filter(it=>val(it)>0).sort((a,b)=>val(b)-val(a));
+ const total=items.reduce((s,it)=>s+val(it),0);
+ if(!items.length||!total){svg.innerHTML='';empty.hidden=false;return}
+ empty.hidden=true;
+ // Squarified treemap: 타일이 최대한 정사각형에 가깝도록 실제 화면 비율로 배치
+ const box=svg.parentElement.getBoundingClientRect(),W=box.width||1000,H=box.height||420,rects=[];
+ {const k=W*H/total;let rest=items.map(it=>({it,a:val(it)*k})),x=0,y=0,w=W,h=H;
+  const sum=r=>r.reduce((t,q)=>t+q.a,0),worst=(row,side)=>{const s=sum(row),mx=Math.max(...row.map(q=>q.a)),mn=Math.min(...row.map(q=>q.a));return Math.max(side*side*mx/(s*s),s*s/(side*side*mn))};
+  while(rest.length){const side=Math.min(w,h);let n=1;while(n<rest.length&&worst(rest.slice(0,n+1),side)<=worst(rest.slice(0,n),side))n++;
+   const row=rest.slice(0,n),s=sum(row);rest=rest.slice(n);
+   if(w>=h){const cw=s/h;let cy=y;row.forEach(q=>{const rh=q.a/cw;rects.push({it:q.it,x,y:cy,w:cw,h:rh});cy+=rh});x+=cw;w-=cw}
+   else{const rh=s/w;let cx=x;row.forEach(q=>{const rw=q.a/rh;rects.push({it:q.it,x:cx,y,w:rw,h:rh});cx+=rw});y+=rh;h-=rh}}}
+ const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+ const color=(r)=>{
+  const strength=clamp(Math.abs(r)/30,0,1);
+  const base=r>=0?[106,35,54]:[32,76,120],bright=r>=0?[226,77,105]:[64,143,220];
+  return `rgb(${base.map((v,i)=>Math.round(v+(bright[i]-v)*(.25+strength*.55))).join(',')})`;
+ };
+ svg.innerHTML=rects.map(({it,x,y,w,h})=>{
+  const r=rate(it),name=esc(it.name),value=fmt(val(it)),rateText=pct(r);
+  return `<div class="hm-cell" data-id="${esc(it.id)}" tabindex="0" role="button" title="${name} · ${value} · ${rateText}" aria-label="${name}, 평가금액 ${value}, 수익률 ${rateText}" style="left:${x/W*100}%;top:${y/H*100}%;width:${w/W*100}%;height:${h/H*100}%"><div style="background:${color(r)}"><span class="hm-name">${name}</span><span class="hm-value">${value}</span><span class="hm-rate" style="color:${r>=0?'#ffd5df':'#d4eaff'}">${rateText}</span></div></div>`;
+ }).join('');
+}
+$('heatmap').addEventListener('click',e=>{const cell=e.target.closest('.hm-cell');if(cell)openDetail(cell.dataset.id)});
+$('heatmap').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const cell=e.target.closest('.hm-cell');if(cell){e.preventDefault();openDetail(cell.dataset.id)}}});
+
+function renderAllocation(){
+ const items=state.items.filter(i=>val(i)>0).sort((a,b)=>val(b)-val(a)),sum=items.reduce((s,i)=>s+val(i),0),svg=$('donut'),legend=$('legend');
+ if(!sum){svg.innerHTML='<circle cx="80" cy="80" r="57" fill="none" stroke="#26354a" stroke-width="20"/>';legend.innerHTML='<div class="muted">데이터 없음</div>';return}
+ let angle=-Math.PI/2,parts='';
+ items.forEach((it,i)=>{const portion=val(it)/sum,delta=portion*Math.PI*2,x1=80+57*Math.cos(angle),y1=80+57*Math.sin(angle),x2=80+57*Math.cos(angle+delta),y2=80+57*Math.sin(angle+delta),large=delta>Math.PI?1:0;parts+=`<path d="M ${x1} ${y1} A 57 57 0 ${large} 1 ${x2} ${y2}" fill="none" stroke="${colors[i%colors.length]}" stroke-width="20"/>`;angle+=delta});
+ if(items.length===1)parts=`<circle cx="80" cy="80" r="57" fill="none" stroke="${colors[0]}" stroke-width="20"/>`;
+ svg.innerHTML=parts+`<text x="80" y="77" text-anchor="middle" fill="#91a0b5" font-size="9">TOTAL</text><text x="80" y="92" text-anchor="middle" fill="#edf3fb" font-size="13" font-weight="700">${items.length}종목</text>`;
+ legend.innerHTML=items.slice(0,6).map((it,i)=>`<div class="legendrow"><span><i class="dot" style="background:${colors[i%colors.length]}"></i>${esc(it.name)}</span><b>${(val(it)/sum*100).toFixed(1)}%</b></div>`).join('');
+}
+function renderHistory(){
+ let arr=history.slice();if(chartRange!=='all'){const days=Number(chartRange),cut=new Date();cut.setDate(cut.getDate()-days);arr=arr.filter(x=>new Date(x.date)>=cut)}
+ const svg=$('historyChart');if(arr.length<2){svg.innerHTML='';$('historyHint').textContent='하루에 한 번 앱을 열면 날짜별 총자산이 기록돼요.';return}
+ const vals=arr.map(x=>num(x.value)),min=Math.min(...vals),max=Math.max(...vals),span=max-min||1,pts=vals.map((v,i)=>[20+i*560/(vals.length-1),150-(v-min)/span*120]),line=pts.map(p=>p.join(',')).join(' '),area=`20,155 ${line} 580,155`;
+ svg.innerHTML=`<defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#54a8ff" stop-opacity=".28"/><stop offset="1" stop-color="#54a8ff" stop-opacity="0"/></linearGradient></defs><line x1="20" y1="30" x2="580" y2="30" stroke="#26354a"/><line x1="20" y1="90" x2="580" y2="90" stroke="#26354a"/><line x1="20" y1="150" x2="580" y2="150" stroke="#26354a"/><polygon points="${area}" fill="url(#areaFill)"/><polyline points="${line}" fill="none" stroke="#54a8ff" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/>`;
+ $('historyHint').textContent=`${arr[0].date} → ${arr[arr.length-1].date} · ${fmt(vals[0])} → ${fmt(vals[vals.length-1])}`;
+}
+function renderTransactions(){
+ const list=transactions.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,5);
+ $('transactions').innerHTML=list.length?list.map(t=>`<div class="tx"><div><b>${esc(t.type)} · ${esc(t.name)}</b><small>${esc(t.date||'')} · ${t.shares}주 × ${fmt(t.price,t.currency||'KRW',2)}</small></div><b>${esc(t.note||'')}</b></div>`).join(''):'<div class="empty">거래 내역이 없어요.</div>';
+ $('quoteInfo').textContent=`USD/KRW: ${state.usdKrw?state.usdKrw.toFixed(2)+'원':'미조회'} · 기준일: ${state.fxDate||'—'} · 보유 종목 ${state.items.length}개`;
+}
+const isKR=sym=>/\.(KS|KQ)$/i.test(sym);
+async function findTicker(q,cur){
+ try{const r=await fetch('https://query1.finance.yahoo.com/v1/finance/search?q='+encodeURIComponent(q)+'&quotesCount=8&newsCount=0&lang=ko-KR&region=KR',{cache:'no-store'});if(!r.ok)return [];
+  const d=await r.json();return (d.quotes||[]).filter(x=>x.symbol&&(x.quoteType==='EQUITY'||x.quoteType==='ETF')&&(!cur||(cur==='KRW')===isKR(x.symbol))).slice(0,5).map(x=>({symbol:x.symbol,name:x.shortname||x.longname||x.symbol,exch:x.exchDisp||''}))}catch(e){return []}
+}
+async function quote(sym){try{const r=await fetch('https://query1.finance.yahoo.com/v8/finance/chart/'+encodeURIComponent(sym)+'?range=1d&interval=1m',{cache:'no-store'});if(!r.ok)return 0;const v=(await r.json()).chart?.result?.[0]?.meta?.regularMarketPrice;return Number.isFinite(v)&&v>0?v:0}catch(e){return 0}}
+let symAuto=true,hintT,hintSeq=0,hintList=[];
+function pickTicker(h){if(!h)return;$('symbol').value=h.symbol;$('currency').value=isKR(h.symbol)?'KRW':'USD';document.querySelectorAll('#symChips .chip').forEach(c=>c.classList.toggle('on',c.dataset.s===h.symbol));quote(h.symbol).then(p=>{if(p&&(!$('price').value||$('price').dataset.auto==='1')){$('price').value=p;$('price').dataset.auto='1'}})}
+function lookupHints(){clearTimeout(hintT);const q=$('name').value.trim();if(q.length<2||!symAuto)return;
+ hintT=setTimeout(async()=>{const seq=++hintSeq,list=await findTicker(q);if(seq!==hintSeq||!symAuto)return;const box=$('symHints');if(!list.length){box.style.display='none';return}
+  hintList=list;$('symChips').innerHTML=list.map(h=>`<button type="button" class="chip" data-s="${esc(h.symbol)}">${esc(h.symbol)}<small>${esc(h.name)}${h.exch?' · '+esc(h.exch):''}</small></button>`).join('');box.style.display='';pickTicker(list[0])},400)}
+$('name').addEventListener('input',lookupHints);
+$('symbol').addEventListener('input',()=>{symAuto=false;$('symHints').style.display='none'});
+$('price').addEventListener('input',()=>{$('price').dataset.auto='0'});
+$('symChips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){symAuto=true;pickTicker(hintList.find(h=>h.symbol===b.dataset.s))}});
+function openModal(item=null){
+ editing=item?item.id:null;$('modalTitle').textContent=item?'종목 수정':'종목 추가';
+ $('name').value=item?.name||'';$('symbol').value=item?.symbol||'';$('currency').value=item?.currency||'USD';$('price').value=item?.price??'';$('shares').value=item?.shares??'';$('buyPrice').value=item?.cost??'';$('buyFx').value=item?.buyFx||'';$('buyDate').value=today();
+
+ symAuto=!(item&&item.symbol);$('price').dataset.auto='';$('symHints').style.display='none';hintSeq++;if(item&&!item.symbol)lookupHints();
+ ['shares','buyPrice','buyFx','buyDate'].forEach(k=>{$(k).closest('.field').style.display=item?'none':''});$('shares').required=$('buyPrice').required=!item;
+ showModal('modal');
+}
+function showModal(id){$('back').style.display='block';$('modal').style.display=$('detail').style.display=$('txModal').style.display=$('tradeModal').style.display='none';$(id).style.display='block'}
+function closeAll(){$('back').style.display='none';$('modal').style.display=$('detail').style.display=$('txModal').style.display=$('tradeModal').style.display='none';selected=null}
+$('assetForm').addEventListener('submit',e=>{
+ e.preventDefault();const name=$('name').value.trim(),symbol=$('symbol').value.trim().toUpperCase(),currency=$('currency').value,price=num($('price').value),shares=num($('shares').value),buyPrice=num($('buyPrice').value),buyFx=num($('buyFx').value)||(state.usdKrw>0?state.usdKrw:0);
+ if(!name||!shares||!buyPrice||!price){toast('종목명·수량·매입가·현재가를 확인해 주세요.');return}
+ if(editing!==null){const it=state.items.find(x=>String(x.id)===String(editing));if(it){it.name=name;it.symbol=symbol;it.currency=currency;it.price=price;}}
+ else {const it={id:Date.now(),name,symbol,currency,price,lots:[{id:Date.now()+'-lot',shares,price:buyPrice,fx:currency==='USD'?buyFx:1,date:$('buyDate').value||today()}]};state.items.push(recalc(it));transactions.push({id:Date.now(),date:$('buyDate').value||today(),type:'매수',name,shares,price:buyPrice,currency,note:'신규 편입'});}
+ persist();closeAll();render();toast('저장했어요.');
+});
+function openDetail(id){const it=state.items.find(x=>String(x.id)===String(id));if(!it)return;selected=it.id;$('detailTitle').textContent=it.name;
+ const lots=it.lots.map((l,i)=>`<div class="tx"><div><b>매수 ${i+1}</b><small>${esc(l.date||'날짜 미상')} · ${l.shares}주 · ${fmt(l.price,it.currency,2)}</small></div><span>${it.currency==='USD'?'환율 '+num(l.fx).toFixed(2):''}</span></div>`).join('');
+ $('detailBody').innerHTML=`<div class="hero-meta"><div class="metric"><label>보유수량</label><b>${it.shares.toLocaleString('ko-KR',{maximumFractionDigits:5})}주</b></div><div class="metric"><label>평가금액</label><b>${fmt(val(it))}</b></div><div class="metric"><label>평균 매입가</label><b>${fmt(it.cost,it.currency,2)}</b></div><div class="metric"><label>현재가</label><b>${fmt(it.price,it.currency,2)}</b></div><div class="metric"><label>원화 손익률</label><b class="${cls(rate(it))}">${pct(rate(it))}</b></div></div><h4 style="font-size:12px;margin:20px 0 5px">매수 내역</h4>${lots||'<div class="empty">매수 내역 없음</div>'}`;
+ showModal('detail');
+}
+let tradeMode='buy';
+function openTrade(mode){
+ const it=state.items.find(x=>String(x.id)===String(selected));if(!it)return;tradeMode=mode;const buy=mode==='buy',usd=it.currency==='USD';
+ $('tradeTitle').textContent=(buy?'추가 매수 · ':'매도 기록 · ')+it.name;
+ $('tradeQtyLabel').textContent=buy?'매수 수량':'매도 수량 (보유 '+it.shares+'주)';
+ $('tradePriceLabel').textContent=(buy?'매수':'매도')+' 1주당 가격 ('+it.currency+')';
+ $('tFxField').style.display=usd?'':'none';$('tFx').value=usd&&state.usdKrw>0?state.usdKrw:'';$('tQty').value='';$('tPrice').value=it.price||'';$('tDate').value=today();
+ $('tradeNote').textContent=buy?'':'먼저 산 물량부터 차감해요. 실현손익은 매수·매도 환율을 모두 반영해 원화로 계산합니다.';
+ showModal('tradeModal');
+}
+$('tradeForm').addEventListener('submit',e=>{
+ e.preventDefault();const it=state.items.find(x=>String(x.id)===String(selected));if(!it)return;
+ const q=num($('tQty').value),p=num($('tPrice').value),usd=it.currency==='USD',fx=usd?num($('tFx').value):1,date=$('tDate').value||today();
+ if(q<=0||p<=0||fx<=0){toast('수량·가격·환율을 확인해 주세요.');return}
+ if(tradeMode==='buy'){
+  it.lots.push({id:Date.now(),shares:q,price:p,fx,date});recalc(it);
+  transactions.push({id:Date.now()+1,date,type:'매수',name:it.name,shares:q,price:p,currency:it.currency,note:'추가 매수'});toast('추가 매수를 반영했어요.');
+ }else{
+  if(q>it.shares+1e-9){toast('보유 수량보다 많이 팔 수 없어요.');return}
+  let left=q,realized=0;
+  it.lots.forEach(l=>{if(left<=0)return;const take=Math.min(l.shares,left);realized+=take*(p*fx-l.price*(usd?num(l.fx||fxNow()):1));l.shares-=take;left-=take});
+  it.lots=it.lots.filter(l=>l.shares>1e-9);recalc(it);
+  transactions.push({id:Date.now(),date,type:'매도',name:it.name,shares:q,price:p,currency:it.currency,note:'실현손익 '+signed(realized)});
+  if(!it.lots.length)state.items=state.items.filter(x=>x.id!==it.id);toast('매도 내역을 반영했어요.');
+ }
+ persist();closeAll();render();
+});
+$('holdings').addEventListener('click',e=>{const tr=e.target.closest('tr[data-id]');if(tr)openDetail(tr.dataset.id)});
+$('addBtn').onclick=()=>openModal();$('closeModal').onclick=closeAll;$('closeDetail').onclick=closeAll;$('back').onclick=closeAll;
+$('buyMore').onclick=()=>openTrade('buy');$('sellSome').onclick=()=>openTrade('sell');$('closeTrade').onclick=()=>openDetail(selected);$('deleteAsset').onclick=()=>{const it=state.items.find(x=>String(x.id)===String(selected));if(it&&confirm(it.name+' 종목을 삭제할까요? 거래 내역은 남아요.')){state.items=state.items.filter(x=>x!==it);persist();closeAll();render();toast('종목을 삭제했어요.')}};$('editAsset').onclick=()=>{const it=state.items.find(x=>String(x.id)===String(selected));if(it)openModal(it)};
+$('allTxBtn').onclick=()=>{$('allTransactions').innerHTML=transactions.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(t=>`<div class="tx"><div><b>${esc(t.type)} · ${esc(t.name)}</b><small>${esc(t.date||'')} · ${t.shares}주 × ${fmt(t.price,t.currency||'KRW',2)}</small></div><b>${esc(t.note||'')}</b></div>`).join('')||'<div class="empty">거래 내역이 없어요.</div>';showModal('txModal')};$('closeTx').onclick=closeAll;
+document.querySelectorAll('[data-range]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-range]').forEach(x=>x.classList.toggle('active',x===b));chartRange=b.dataset.range;renderHistory()});
+async function refreshFx(){
+ const srcs=[['https://open.er-api.com/v6/latest/USD',d=>d.rates&&d.rates.KRW],['https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW',d=>d.rates&&d.rates.KRW],['https://api.frankfurter.app/latest?from=USD&to=KRW',d=>d.rates&&d.rates.KRW],['https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1m',d=>d.chart?.result?.[0]?.meta?.regularMarketPrice]];
+ for(const [u,pick] of srcs){try{const r=await fetch(u,{cache:'no-store'});if(!r.ok)continue;const v=Number(pick(await r.json()));if(v>500&&v<3000){state.usdKrw=v;state.fxDate=today();return true}}catch(e){}}
+ return false;
+}
+async function refresh(){
+ if(busy)return;busy=true;$('refreshBtn').textContent='조회 중…';
+ try{
+  const fxOk=await refreshFx();
+  let ok=0,fail=0,linked=0;
+  for(const it of state.items.filter(i=>!i.symbol)){const h=(await findTicker(it.name,it.currency))[0];if(h){it.symbol=h.symbol;linked++}}
+  await Promise.all(state.items.filter(it=>it.symbol).map(async it=>{try{const res=await fetch('https://query1.finance.yahoo.com/v8/finance/chart/'+encodeURIComponent(it.symbol)+'?range=1d&interval=1m',{cache:'no-store'});if(!res.ok)throw 0;const d=await res.json(),mt=d.chart?.result?.[0]?.meta||{},v=mt.regularMarketPrice;if(!Number.isFinite(v)||v<=0||(mt.currency&&mt.currency!==it.currency))throw 0;it.price=v;ok++}catch(e){fail++}}));
+  saveHistory();persist();render();$('marketStatus').textContent='갱신 '+new Date().toLocaleTimeString('ko-KR');toast(`시세 갱신 · 성공 ${ok} / 실패 ${fail}`+(fxOk?'':' · 환율 조회 실패')+(linked?` · 티커 ${linked}개 자동 등록`:''));
+ }catch(e){$('quoteInfo').textContent='시세 자동 조회에 실패했어요. 입력한 현재가는 유지됩니다.'}
+ finally{busy=false;$('refreshBtn').textContent='↻ 시세 갱신'}
+}
+$('refreshBtn').onclick=refresh;setInterval(()=>{if(!document.hidden)refresh()},300000);
+$('backupBtn').onclick=()=>{const blob=new Blob([JSON.stringify({state,transactions,history},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='portfolio-backup-'+today()+'.json';a.click();URL.revokeObjectURL(url);toast('백업 파일을 저장했어요.')};
+$('restoreBtn').onclick=()=>$('restoreFile').click();
+$('restoreFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!d.state||!Array.isArray(d.state.items))throw 0;if(!confirm('현재 데이터를 백업 파일 내용으로 교체할까요?'))return;state=d.state;state.items=state.items.map(normalize);transactions=Array.isArray(d.transactions)?d.transactions:[];history=Array.isArray(d.history)?d.history:[];persist();render();toast('백업 데이터를 불러왔어요.')}catch(err){toast('올바른 백업 파일이 아니에요.')}e.target.value=''};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+$('holdings').addEventListener('keydown',e=>{if(e.key==='Enter'){const tr=e.target.closest('tr[data-id]');if(tr)openDetail(tr.dataset.id)}});
+$('fx').style.cursor='pointer';$('fx').onclick=()=>{const v=Number(prompt('현재 USD/KRW 환율을 입력해 주세요',String(fxNow())));if(v>500&&v<3000){state.usdKrw=v;state.fxDate=today();persist();render();toast('환율을 직접 입력했어요.')}};
+load();render();if(window.ResizeObserver)new ResizeObserver(()=>renderHeatmap()).observe($('heatmap').parentElement);setTimeout(refresh,900);
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0)navigator.serviceWorker.register('sw.js').catch(()=>{});var sp=document.getElementById('splash');if(sp)sp.addEventListener('animationend',function(e){if(e.animationName==='splashOut')sp.remove()})</script>
+</body>
+</html>
